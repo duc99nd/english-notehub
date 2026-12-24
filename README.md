@@ -2,6 +2,10 @@
 
 English Notehub is a bilingual learning desk for software professionals who need clearer English for standups, client meetings, technical decisions, difficult conversations, and career growth.
 
+**[Open the live site](https://english-notehub.vercel.app)**
+
+[![English Notehub home page with workplace situations such as standups, code review and incidents](.github/assets/home.png)](https://english-notehub.vercel.app)
+
 The product is organized around workplace outcomes. CEFR labels indicate approximate language difficulty; they are not a claim of formal assessment or certification.
 
 ## What learners get
