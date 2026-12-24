@@ -66,3 +66,9 @@ scripts/quality-lint.cjs    Editorial depth report
 src/components/learn/       Lesson practice controls
 src/components/home/        Situation-first discovery experience
 ```
+
+## License
+
+- **Code:** [MIT](LICENSE).
+- **Lessons in `docs/`:** [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). You may share and adapt them for non-commercial use if you credit English Notehub and keep the same license.
+- Third-party skills in `.agent/` and `.codex/` keep their own licenses.
